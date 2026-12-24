@@ -58,38 +58,6 @@ the same username and IP address within ten minutes
 The detection engine generates a HIGH severity alert
 when the threshold is reached
 
-## Installation
-
-1. Install Python 3.12 or later
-2. Clone or download the repository
-3. Open the project directory
-4. Create a virtual environment
-5. Install dependencies
-
-```powershell
-python -m venv .venv
-.\.venv\Scripts\Activate.ps1
-python -m pip install -r requirements.txt
-```
-
-## Running SentinelX
-
-Run the dashboard:
-
-```powershell
-python -m streamlit run app.py
-```
-
-Open the local URL displayed in your terminal
-
-## Testing
-
-Run the detection engine tests:
-
-```powershell
-python -m unittest discover -s tests -v
-```
-
 ## Screenshots
 
 Screenshots demonstrating the application
